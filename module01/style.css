@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+}
+.layout{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px auto 60px;
+    gap: 20px;
+    height: 100vh;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer"
+        ;
+
+}
+.border{
+    border: 2px solid black;
+}
+.header-container{
+    grid-area: header;
+    background-color:  #008080;
+}
+.sidebar-container{
+    grid-area: sidebar;
+    background-color:#FF0000;
+}
+.main-container{
+    grid-area: main;
+    background-color: #FFD700;
+}
+.footer-container{
+    grid-area: footer;
+    background-color: #FF7373;
+}

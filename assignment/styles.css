@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+
+body{
+    margin:0;
+    background-color: black;
+    font-family: poppins; 
+}
+.layout{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 150px auto;
+    grid-template-rows: 60px auto 70px;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    gap: 10px;    
+
+}
+.item{
+    border-radius: 1rem;
+}
+.header-container{
+    grid-area: header;
+    background-color: 	#eaff7b;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center
+}
+.sidebar-container{
+    grid-area : sidebar;
+    background-color: 	#00ffab;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:12px;
+}
+.main-container{
+    grid-area: main;
+    background-color: #29bdc1;
+    padding: 30px;
+    display: grid;
+    grid-template-rows: repeat(3,minmax(200px,1fr));
+    justify-content: center;
+    gap: 10px;
+
+}
+.footer-container{
+    grid-area : footer;
+    background-color: 	#913f92;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    font-weight: normal;
+}
+.list-menu{
+    display: grid;
+    grid-template-rows:repeat(4, 1fr);
+    gap: 100px;
+    list-style-type: none;
+}
+.sidebar-item{
+    gap:100px;
+}
+.card-heading{
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.card-desc{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.card-img{
+    width: 170px;
+    border-radius: 20px;
+}
+.card{
+    text-align: center;
+}

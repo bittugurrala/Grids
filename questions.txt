@@ -1,0 +1,92 @@
+
+#**MODULE 1 – Grid Container Basics (10 Practice Problems)**
+
+These questions build confidence in layout creation, columns, rows, and gaps.
+
+### **1.** Create a grid with **3 columns**, each **200px** wide.
+
+### **2.** Create a grid with **2 columns** (100px and 300px).
+
+### **3.** Create a grid with **4 rows**, each row = 100px height.
+
+### **4.** Create a grid with **3 columns** and **no gap**.
+
+### **5.** Create a grid with **3 columns** and **20px column-gap only**.
+
+### **6.** Create a grid with **4 columns**, each exactly **25% width**.
+
+### **7.** Create a grid with **rows defined as**: 50px, auto, 100px.
+
+### **8.** Create a grid with **10px row-gap** and **1rem column-gap**.
+
+### **9.** Create a grid with **2 columns**, where the second column automatically fits content width (`auto`).
+
+### **10.** Create a grid with **3 equal columns**, where all grid items have an internal padding of 20px.
+
+---
+
+# 🧑‍🏫 **MODULE 2 – The fr Unit (10 Practice Problems)**
+
+These teach fraction-based fluid layouts.
+
+### **1.** Create columns: `1fr 1fr`.
+
+### **2.** Create columns: `2fr 1fr`.
+
+### **3.** Create columns: `1fr 2fr 1fr`.
+
+### **4.** Create columns: `0.5fr 1fr 2fr`.
+
+### **5.** Create 4 equal columns using fr.
+
+### **6.** Create a layout with: sidebar = 200px, content = 2fr.
+
+### **7.** Create: `grid-template-columns: 1fr auto 2fr;`.
+
+### **8.** Create a 3-column layout where middle column is biggest: `1fr 3fr 1fr`.
+
+### **9.** Create 5 equal flexible columns using fr.
+
+### **10.** Create a layout: left = auto, right = 1fr.
+
+---
+
+# 🧑‍🏫 **MODULE 3 – repeat() (10 Practice Problems)**
+
+These train repeat patterns, equal columns, and alternated sequences.
+
+### **1.** Create 4 equal columns using `repeat()`.
+
+### **2.** Create 5 columns, all 150px, using repeat().
+
+### **3.** Create 3 columns of 1fr using repeat().
+
+### **4.** Create: `200px 200px 200px 200px` using repeat().
+
+### **5.** Create 8 equal rows (height 50px each) using repeat().
+
+### **6.** Create a pattern repeated 3 times: “100px 1fr”.
+
+### **7.** Create 6 columns where each is `2fr`.
+
+### **8.** Create 10 columns, each 100px.
+
+### **9.** Create 3 rows: auto, auto, auto (with repeat).
+
+### **10.** Create a pattern repeated 2 times: `50px 50px auto`.
+
+---
+
+If this format is good, I will prepare **10 exercises for every next module** (Module 4 to Module 12).
+
+---
+
+## ✅ Your task now
+
+Tell me **which module you want to practice first**:
+
+* Module 1
+* Module 2
+* Module 3
+
+After you choose, you can send the answers **one by one**, and I will check & correct like a trainer.
